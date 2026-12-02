@@ -3,8 +3,9 @@
  "keys": [
   {
    "h": "a0554f86235c9bf831956cf24ab45802f3208c57f8cc0dc2ba4c1ba23d85e99c",
-   "on": false,
-   "exp": null
+   "on": true,
+   "exp": null,
+   "beta": false
   }
  ]
 }
